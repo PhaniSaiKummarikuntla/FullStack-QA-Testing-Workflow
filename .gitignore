@@ -1,0 +1,7 @@
+*.pyo
+*.pyd
+
+.env
+myenv/
+__pycache__/
+*.pyc
